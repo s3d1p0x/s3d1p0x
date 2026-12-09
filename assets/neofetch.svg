@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="783" height="428" viewBox="0 0 783 428">
+<rect width="100%" height="100%" fill="#0D1117" rx="6"/>
+<rect width="100%" height="100%" fill="#0D1117" opacity="0"><animate id="cycle" attributeName="opacity" from="0" to="0" dur="5.80s" repeatCount="indefinite"/></rect>
+<style>text{font-family:"Fira Code","Cascadia Code","Courier New",monospace;font-size:14px;}</style>
+<clipPath id="clip0"><rect x="0" y="10" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.30s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip0)"><text x="16" y="24" fill="#00FF41" xml:space="preserve">                   -`</text><text x="360.4" y="24" fill="#00FF41" xml:space="preserve">s3d1p0x@pentest-rig</text></g>
+<clipPath id="clip1"><rect x="0" y="29" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.41s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip1)"><text x="16" y="43" fill="#00FF41" xml:space="preserve">                  .o+`</text><text x="360.4" y="43" fill="#3fae57" xml:space="preserve">--------------------</text></g>
+<clipPath id="clip2"><rect x="0" y="48" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.52s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip2)"><text x="16" y="62" fill="#00FF41" xml:space="preserve">                 `ooo/</text><text x="360.4" y="62" fill="#00FF41" xml:space="preserve">OS: Arch Linux x86_64</text></g>
+<clipPath id="clip3"><rect x="0" y="67" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.63s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip3)"><text x="16" y="81" fill="#00FF41" xml:space="preserve">                `+oooo:</text><text x="360.4" y="81" fill="#00FF41" xml:space="preserve">Kernel: Linux</text></g>
+<clipPath id="clip4"><rect x="0" y="86" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.74s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip4)"><text x="16" y="100" fill="#00FF41" xml:space="preserve">               `+oooooo:</text><text x="360.4" y="100" fill="#00FF41" xml:space="preserve">Shell: zsh</text></g>
+<clipPath id="clip5"><rect x="0" y="105" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.85s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip5)"><text x="16" y="119" fill="#00FF41" xml:space="preserve">               -+oooooo+:</text><text x="360.4" y="119" fill="#00FF41" xml:space="preserve">Role: Offensive Security / Pentester</text></g>
+<clipPath id="clip6"><rect x="0" y="124" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+0.96s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip6)"><text x="16" y="138" fill="#00FF41" xml:space="preserve">             `/:-:++oooo+:</text><text x="360.4" y="138" fill="#00FF41" xml:space="preserve">Languages: Python, C, Assembly</text></g>
+<clipPath id="clip7"><rect x="0" y="143" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.07s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip7)"><text x="16" y="157" fill="#00FF41" xml:space="preserve">            `/++++/+++++++:</text><text x="360.4" y="157" fill="#00FF41" xml:space="preserve">Tools: Burp Suite, Metasploit, Ghidra, Wireshark</text></g>
+<clipPath id="clip8"><rect x="0" y="162" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.18s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip8)"><text x="16" y="176" fill="#00FF41" xml:space="preserve">           `/++++++++++++++:</text><text x="360.4" y="176" fill="#00FF41" xml:space="preserve">Status: breaking things so prod doesn&#x27;t have to</text></g>
+<clipPath id="clip9"><rect x="0" y="181" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.29s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip9)"><text x="16" y="195" fill="#00FF41" xml:space="preserve">          `/+++ooooooooooooo/`</text></g>
+<clipPath id="clip10"><rect x="0" y="200" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.40s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip10)"><text x="16" y="214" fill="#00FF41" xml:space="preserve">         ./ooosssso++osssssso+`</text></g>
+<clipPath id="clip11"><rect x="0" y="219" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.51s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip11)"><text x="16" y="233" fill="#00FF41" xml:space="preserve">        .oossssso-````/ossssss+`</text></g>
+<clipPath id="clip12"><rect x="0" y="238" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.62s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip12)"><text x="16" y="252" fill="#00FF41" xml:space="preserve">       -osssssso.      :ssssssso.</text></g>
+<clipPath id="clip13"><rect x="0" y="257" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.73s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip13)"><text x="16" y="271" fill="#00FF41" xml:space="preserve">      :osssssss/        osssso+++.</text></g>
+<clipPath id="clip14"><rect x="0" y="276" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.84s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip14)"><text x="16" y="290" fill="#00FF41" xml:space="preserve">     /ossssssss/        +ssssooo/-</text></g>
+<clipPath id="clip15"><rect x="0" y="295" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+1.95s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip15)"><text x="16" y="309" fill="#00FF41" xml:space="preserve">   `/ossssso+/:-        -:/+osssso+-</text></g>
+<clipPath id="clip16"><rect x="0" y="314" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+2.06s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip16)"><text x="16" y="328" fill="#00FF41" xml:space="preserve">  `+sso+:-`                 `.-/+oso:</text></g>
+<clipPath id="clip17"><rect x="0" y="333" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+2.17s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip17)"><text x="16" y="347" fill="#00FF41" xml:space="preserve"> `++:.                           `-/+/</text></g>
+<clipPath id="clip18"><rect x="0" y="352" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+2.28s" dur="0.32s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clip18)"><text x="16" y="366" fill="#00FF41" xml:space="preserve"> .`                                 `/</text></g>
+<clipPath id="clipPrompt"><rect x="0" y="371" width="0" height="19"><animate attributeName="width" from="0" to="779" begin="cycle.begin+2.60s" dur="0.25s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#clipPrompt)"><text x="16" y="385" fill="#00FF41" xml:space="preserve">~ $</text></g>
+<rect x="45.4" y="371" width="8.4" height="15" fill="#00FF41" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4483;0.4500;0.5345;0.5776" begin="cycle.begin" dur="5.80s" repeatCount="indefinite" calcMode="discrete"/></rect>
+</svg>
