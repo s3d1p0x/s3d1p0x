@@ -2,6 +2,32 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=whoami+%3D+s3d1p0x;role+%3D+pentester;shell+%3D+%2Fbin%2Fzsh" alt="Typing SVG" />
 </h1>
 
+<div align="center">
+
+<pre>
+                   -`                    s3d1p0x@pentest-rig
+                  .o+`                   --------------------
+                 `ooo/                   OS: Arch Linux x86_64
+                `+oooo:                  Kernel: Linux
+               `+oooooo:                 Shell: zsh
+               -+oooooo+:                Role: Offensive Security / Pentester
+             `/:-:++oooo+:               Languages: Python, C, Assembly
+            `/++++/+++++++:              Tools: Burp Suite, Metasploit, Ghidra, Wireshark
+           `/++++++++++++++:             Status: breaking things so prod doesn't have to
+          `/+++ooooooooooooo/`
+         ./ooosssso++osssssso+`
+        .oossssso-````/ossssss+`
+       -osssssso.      :ssssssso.
+      :osssssss/        osssso+++.
+     /ossssssss/        +ssssooo/-
+   `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+ `++:.                           `-/+/
+ .`                                 `/
+</pre>
+
+</div>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=s3d1p0x&label=Profile%20views&color=00FF41&style=flat" alt="profile views" />
 </p>
