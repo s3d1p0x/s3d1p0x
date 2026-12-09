@@ -14,11 +14,9 @@
 
 ### `0x00` whoami
 
-```
-> Pentester / Offensive Security
-> Je casse des choses pour que d'autres n'aient pas à les subir cassées en prod.
-> Low-level enjoyer : du shellcode à l'exploit, en passant par le reverse.
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/s3d1p0x/s3d1p0x/main/assets/bio.svg" alt="bio" />
+</p>
 
 ---
 
