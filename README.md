@@ -44,6 +44,16 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=s3d1p0x&theme=react&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
 </p>
 
+### `0x03` contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/s3d1p0x/s3d1p0x/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/s3d1p0x/s3d1p0x/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/s3d1p0x/s3d1p0x/output/github-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 <p align="center"><i>Les projets les plus intéressants sont privés — confidentialité oblige. 🔒</i></p>
